@@ -1,5 +1,17 @@
 var isDate = function (input) {
-  //   write your code here
+  if (input === null || input === undefined) {
+        return false;
+    }
+
+    let date = new Date(input);
+
+    if (isNaN(date.getTime())) {
+        return false;
+    }
+
+    return true;
+};
+	
 };
 
 // Do not change the code below.
